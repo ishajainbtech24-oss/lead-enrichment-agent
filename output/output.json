@@ -1,0 +1,479 @@
+{
+  "summary": {
+    "domains": 3,
+    "succeeded": 3,
+    "partial": 0,
+    "failed": 0,
+    "total_tokens": 30885,
+    "total_estimated_cost_usd": 0.012345
+  },
+  "results": [
+    {
+      "domain": "postman.com",
+      "status": "success",
+      "company_name": "Postman",
+      "company_overview": "Postman provides a collaboration platform for API development, enabling teams to design, test, mock, document, and monitor APIs. Its core product streamlines the entire API lifecycle, helping users create better APIs faster.",
+      "target_audience": "API developers and engineering teams",
+      "icp_segments": [
+        "Individual developers",
+        "Development teams",
+        "Enterprises",
+        "Partner programs",
+        "API owners",
+        "Technology companies"
+      ],
+      "contact_points": [
+        {
+          "email": "help@postman.com",
+          "type": "support",
+          "source": "page_content"
+        },
+        {
+          "email": "info-jp@postman.com",
+          "type": "general",
+          "source": "page_content"
+        },
+        {
+          "email": "info@postman.com",
+          "type": "general",
+          "source": "page_content"
+        }
+      ],
+      "key_leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "title": "CEO/Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+          "linkedin_source": "website"
+        },
+        {
+          "name": "Ankit Sobti",
+          "title": null,
+          "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+          "linkedin_source": "website"
+        },
+        {
+          "name": "Abhijit Kane",
+          "title": null,
+          "linkedin_url": "https://www.linkedin.com/in/abhijitkane",
+          "linkedin_source": "website"
+        }
+      ],
+      "data_confidence_score": 0.99,
+      "confidence_breakdown": {
+        "overview": 0.2,
+        "target_audience": 0.15,
+        "contact_points": 0.15,
+        "leadership": 0.25,
+        "source_coverage": 0.1,
+        "llm_self_assessment": 0.14
+      },
+      "pages_crawled": [
+        {
+          "url": "https://www.postman.com/",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "API engineering for your agents",
+          "clean_chars": 3334,
+          "error": null,
+          "discovered_by": "seed"
+        },
+        {
+          "url": "https://www.postman.com/company/press-media/",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Press and Media | Postman",
+          "clean_chars": 3469,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://support.postman.com/hc/en-us",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Postman",
+          "clean_chars": 1167,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://www.postman.com/solutions/partner-api-management/",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Partner API Management | Postman API Platform",
+          "clean_chars": 6000,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://www.postman.com/pricing/",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Plans & Pricing | Postman API Platform",
+          "clean_chars": 5977,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://www.postman.com/solutions/api-lifecycle-management/",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "API Lifecycle Management | Postman API Platform",
+          "clean_chars": 6014,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://www.postman.com/company/contact-sales/",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Contact Our Sales Team & Get Started | Postman",
+          "clean_chars": 356,
+          "error": null,
+          "discovered_by": "agent"
+        },
+        {
+          "url": "https://www.postman.com/company/about-postman/",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "About Postman",
+          "clean_chars": 3879,
+          "error": null,
+          "discovered_by": "agent"
+        },
+        {
+          "url": "https://www.postman.com/company/contact-us/",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Contact Us | Postman",
+          "clean_chars": 1055,
+          "error": null,
+          "discovered_by": "agent"
+        }
+      ],
+      "agent_trace": [
+        "homepage fetched via playwright (457,836 raw chars -> 3,334 clean)",
+        "discovered 9 links on homepage, 0 from sitemap; visiting ['/solutions/partner-api-management', '/company/press-media', '/hc/en-us', '/pricing', '/solutions/api-lifecycle-management']",
+        "LLM extraction from 6 pages (12,000 chars context)",
+        "agent step 1: missing ['public contact emails']; visiting ['https://www.postman.com/company/contact-us', 'https://www.postman.com/company/contact-sales', 'https://www.postman.com/company/about-postman'] - The Contact Us and Contact Sales pages are most likely to list public email addresses, and the About page may also provide a general contact email.",
+        "LLM extraction from 9 pages (12,000 chars context)"
+      ],
+      "errors": [],
+      "warnings": [],
+      "usage": {
+        "llm_calls": 3,
+        "prompt_tokens": 8440,
+        "completion_tokens": 2093,
+        "total_tokens": 10533,
+        "estimated_cost_usd": 0.004271,
+        "raw_html_chars": 3941993,
+        "llm_context_chars": 12000
+      },
+      "model": "openai/gpt-oss-120b",
+      "duration_seconds": 57.36,
+      "extracted_at": "2026-12-18T18:25:32+00:00"
+    },
+    {
+      "domain": "supabase.com",
+      "status": "success",
+      "company_name": "Supabase",
+      "company_overview": "Supabase provides a Postgres-based development platform that offers authentication, instant APIs, realtime data, edge functions, storage, and vector embeddings. Its core product is an open-source backend-as-a-service enabling developers to build and scale applications quickly.",
+      "target_audience": "Developers building production-grade applications",
+      "icp_segments": [
+        "Developers",
+        "AI builders",
+        "Enterprises",
+        "Startups",
+        "Non-technical teams",
+        "Fast-growing companies"
+      ],
+      "contact_points": [
+        {
+          "email": "abuse@supabase.com",
+          "type": "security",
+          "source": "page_content"
+        },
+        {
+          "email": "help-events@supabase.com",
+          "type": "support",
+          "source": "page_content"
+        },
+        {
+          "email": "legal@supabase.com",
+          "type": "other",
+          "source": "page_content"
+        },
+        {
+          "email": "privacy@supabase.com",
+          "type": "other",
+          "source": "page_content"
+        },
+        {
+          "email": "security@supabase.com",
+          "type": "security",
+          "source": "page_content"
+        }
+      ],
+      "key_leadership": [
+        {
+          "name": "Jakob Steinn",
+          "title": "Co-founder & Tech Lead",
+          "linkedin_url": "https://www.linkedin.com/in/jakobsteinn",
+          "linkedin_source": "search"
+        },
+        {
+          "name": "Seth",
+          "title": "Chief Innovation Officer",
+          "linkedin_url": null,
+          "linkedin_source": null
+        },
+        {
+          "name": "Tracy Lane",
+          "title": "General Counsel",
+          "linkedin_url": "https://www.linkedin.com/in/tracy-lane-5baa7023",
+          "linkedin_source": "search"
+        }
+      ],
+      "data_confidence_score": 0.95,
+      "confidence_breakdown": {
+        "overview": 0.2,
+        "target_audience": 0.15,
+        "contact_points": 0.15,
+        "leadership": 0.217,
+        "source_coverage": 0.1,
+        "llm_self_assessment": 0.138
+      },
+      "pages_crawled": [
+        {
+          "url": "https://supabase.com/",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Supabase | The Postgres Development Platform",
+          "clean_chars": 3075,
+          "error": null,
+          "discovered_by": "seed"
+        },
+        {
+          "url": "https://supabase.com/company",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "One of the world's fastest-growing open source communities | Supabase",
+          "clean_chars": 2115,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://supabase.com/contact/sales",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Contact Sales & Request a Demo | Supabase",
+          "clean_chars": 371,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://supabase.com/solutions/innovation-teams",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "The Production Backend for AI-Built Applications | Supabase",
+          "clean_chars": 5971,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://supabase.com/auth",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Auth | Supabase",
+          "clean_chars": 3989,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://supabase.com/pricing",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Pricing & Fees | Supabase",
+          "clean_chars": 5979,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://forms.supabase.com/enterprise",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Enterprise Contact Form",
+          "clean_chars": 28,
+          "error": "page rendered almost no text",
+          "discovered_by": "agent"
+        },
+        {
+          "url": "https://supabase.com/support",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Help & Support | Supabase",
+          "clean_chars": 491,
+          "error": null,
+          "discovered_by": "agent"
+        },
+        {
+          "url": "https://supabase.com/contact-us",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Contact Us | Supabase",
+          "clean_chars": 1355,
+          "error": null,
+          "discovered_by": "agent"
+        }
+      ],
+      "agent_trace": [
+        "homepage fetched via playwright (1,123,325 raw chars -> 3,075 clean)",
+        "discovered 15 links on homepage, 0 from sitemap; visiting ['/solutions/innovation-teams', '/company', '/contact/sales', '/pricing', '/auth']",
+        "LLM extraction from 6 pages (12,000 chars context)",
+        "agent step 1: missing ['public contact emails']; visiting ['https://supabase.com/contact-us', 'https://supabase.com/support', 'https://forms.supabase.com/enterprise'] - Contact pages are most likely to list public email addresses.",
+        "LLM extraction from 9 pages (11,597 chars context)",
+        "search: found LinkedIn for 2/3 leaders not linked on the site"
+      ],
+      "errors": [],
+      "warnings": [],
+      "usage": {
+        "llm_calls": 3,
+        "prompt_tokens": 8563,
+        "completion_tokens": 1874,
+        "total_tokens": 10437,
+        "estimated_cost_usd": 0.004156,
+        "raw_html_chars": 2962258,
+        "llm_context_chars": 11597
+      },
+      "model": "openai/gpt-oss-120b",
+      "duration_seconds": 75.37,
+      "extracted_at": "2026-12-18T18:26:29+00:00"
+    },
+    {
+      "domain": "vapi.ai",
+      "status": "success",
+      "company_name": "Vapi",
+      "company_overview": "Vapi provides a platform for building, testing, and deploying advanced voice AI agents. Its core product enables developers to create conversational voice agents quickly with integrated telephony, monitoring, and enterprise‑grade features.",
+      "target_audience": "Developers building voice AI agents",
+      "icp_segments": [
+        "Enterprises",
+        "Fortune 100 companies",
+        "Builders & early teams",
+        "Scaling production teams",
+        "Sales analytics teams",
+        "Call list management users"
+      ],
+      "contact_points": [
+        {
+          "email": "support@vapi.ai",
+          "type": "support",
+          "source": "page_content"
+        }
+      ],
+      "key_leadership": [
+        {
+          "name": "Jason Mitura",
+          "title": "VP of Software Development",
+          "linkedin_url": "https://www.linkedin.com/in/jasonmitura",
+          "linkedin_source": "search"
+        }
+      ],
+      "data_confidence_score": 0.97,
+      "confidence_breakdown": {
+        "overview": 0.2,
+        "target_audience": 0.15,
+        "contact_points": 0.15,
+        "leadership": 0.25,
+        "source_coverage": 0.1,
+        "llm_self_assessment": 0.117
+      },
+      "pages_crawled": [
+        {
+          "url": "https://vapi.ai/",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "clean_chars": 2571,
+          "error": null,
+          "discovered_by": "seed"
+        },
+        {
+          "url": "https://vapi.ai/sales",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Contact Sales - VAPI",
+          "clean_chars": 458,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://vapi.ai/custom-agents/automated-sales-team-performance-reports",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "clean_chars": 4336,
+          "error": null,
+          "discovered_by": "sitemap"
+        },
+        {
+          "url": "https://vapi.ai/vapicon-2026-speaker-submissions",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "VapiCon 2026 | Call for Speakers",
+          "clean_chars": 1154,
+          "error": null,
+          "discovered_by": "sitemap"
+        },
+        {
+          "url": "https://vapi.ai/custom-agents/call-list-management-agent",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "clean_chars": 4685,
+          "error": null,
+          "discovered_by": "sitemap"
+        },
+        {
+          "url": "https://vapi.ai/pricing",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Vapi - Build Advanced Voice AI Agents",
+          "clean_chars": 3620,
+          "error": null,
+          "discovered_by": "heuristic"
+        },
+        {
+          "url": "https://vapi.ai/support",
+          "status": 200,
+          "fetch_method": "playwright",
+          "title": "Vapi Support | Build Voice AI Solutions",
+          "clean_chars": 1732,
+          "error": null,
+          "discovered_by": "agent"
+        }
+      ],
+      "agent_trace": [
+        "homepage fetched via playwright (4,588,815 raw chars -> 2,571 clean)",
+        "discovered 3 links on homepage, 21 from sitemap; visiting ['/custom-agents/automated-sales-team-performance-reports', '/vapicon-2026-speaker-submissions', '/sales', '/pricing', '/custom-agents/call-list-management-agent']",
+        "LLM extraction from 6 pages (11,132 chars context)",
+        "agent step 1: missing ['public contact emails']; visiting ['https://vapi.ai/support'] - The support page is most likely to list public contact email addresses needed.",
+        "LLM extraction from 7 pages (11,909 chars context)",
+        "search: found LinkedIn for 1/1 leaders not linked on the site"
+      ],
+      "errors": [],
+      "warnings": [],
+      "usage": {
+        "llm_calls": 3,
+        "prompt_tokens": 8214,
+        "completion_tokens": 1701,
+        "total_tokens": 9915,
+        "estimated_cost_usd": 0.003918,
+        "raw_html_chars": 6777343,
+        "llm_context_chars": 11909
+      },
+      "model": "openai/gpt-oss-120b",
+      "duration_seconds": 76.69,
+      "extracted_at": "2026-12-18T18:27:45+00:00"
+    }
+  ]
+}

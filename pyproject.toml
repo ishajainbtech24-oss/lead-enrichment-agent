@@ -1,0 +1,24 @@
+[project]
+name = "lead-enrichment-agent"
+version = "1.0.0"
+description = "Autonomous agent that crawls company websites and extracts structured lead intelligence with an LLM"
+requires-python = ">=3.10"
+dependencies = [
+  "playwright>=1.45", "httpx>=0.27", "beautifulsoup4>=4.12", "lxml>=5.0", "markdownify>=0.13",
+  "pydantic>=2.7", "pydantic-settings>=2.3", "openai>=1.40", "instructor>=1.4", "rich>=13.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+lead-agent = "lead_agent.cli:main"
+
+[tool.setuptools]
+packages = ["lead_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
